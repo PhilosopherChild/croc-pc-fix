@@ -1,0 +1,38 @@
+Croc PC Fix 1.0.0
+Unofficial Windows patch for Croc: Legend of the Gobbos (original PC 1.0)
+
+This download contains only the patch. Bring your own original PC game.
+Keep the game disc inserted or mounted during play.
+
+1. Extract the entire ZIP to its own folder.
+2. Run ApplyCrocFix.exe. Leave CrocFix.dll beside it.
+3. Select the original croc.exe from the game folder containing gdata.
+4. Select a writable parent folder outside your original installation.
+   The patcher will create a new Croc folder there.
+5. Launch CrocPlay.exe from the new folder. Use F11 for fullscreen.
+
+No administrator rights, Python or compatibility settings are needed.
+An existing destination is left untouched. Choose a different parent if
+it already contains a folder called Croc.
+
+Xbox                             Keyboard               Action
+Left stick or D-pad              Arrows                 Move and turn
+A                                Space                  Select / jump
+B or Menu                        Escape                 Back / pause
+X                                Left Ctrl              Tail swipe
+Y                                Left Shift             Turn around
+LB / RB or LT / RT               Z / X                  Sidestep
+Right stick up / down            Q / A                  Tilt camera
+Right stick click                W                      Camera control
+View                             Enter                  Confirm
+
+Keep the original keyboard bindings for these controller controls.
+Windows per-app volume controls the effects. CD music requires audio
+tracks on the original disc. No soundtrack is included.
+
+Your new saves and preferences live in the new Croc folder. Keep
+Game.sav and key.txt if you remove the patch or create another copy.
+
+For the supported executable hash, required files, test coverage and
+troubleshooting, see README.md or visit the project on GitHub.
+https://github.com/PhilosopherChild/croc-pc-fix

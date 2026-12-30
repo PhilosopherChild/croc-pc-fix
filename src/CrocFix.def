@@ -1,0 +1,20 @@
+LIBRARY CrocFix
+EXPORTS
+DirectInputCreateA=GameInput
+joyGetPosEx=NoLegacyPad
+DirectDrawCreate=GameDraw
+RegCreateKeyExA=LocalOpen
+RegQueryValueExA=LocalQuery
+RegSetValueExA=LocalSet
+RegCloseKey=LocalClose
+mixerSetControlDetails=LocalVolume
+CreateWindowExA=LocalWindow
+GetDeviceCaps=GameCaps
+GetSystemPaletteEntries=InitialColors
+mixerGetNumDevs=CountMixer
+mixerOpen=OpenMixer
+midiOutGetNumDevs=MidiCount
+LoadLibraryA=Library
+mixerGetDevCapsA=MixerCaps
+mixerGetID=MixerId
+mixerClose=CloseMixer
